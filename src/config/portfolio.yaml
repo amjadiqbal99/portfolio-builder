@@ -1,0 +1,48 @@
+title: Portfolio Configuration
+description: This YAML file contains the configuration for the portfolio, including sections for projects, blog posts, experience, skills, and contact information.
+
+portfolio:
+  name: Your Name
+  title: Your Title
+  description: A brief description of yourself or your portfolio.
+  email: your.email@example.com
+  social:
+    github: https://github.com/yourusername
+    linkedin: https://linkedin.com/in/yourusername
+    twitter: https://twitter.com/yourusername
+  projects:
+    - title: Project One
+      description: A brief description of Project One.
+      url: https://link-to-your-project-one.com
+      technologies: [React, Node.js, Tailwind CSS]
+    - title: Project Two
+      description: A brief description of Project Two.
+      url: https://link-to-your-project-two.com
+      technologies: [Next.js, TypeScript, GraphQL]
+  blogPosts:
+    - title: Blog Post One
+      date: 2023-01-01
+      summary: A brief summary of Blog Post One.
+      url: /blog/post-one
+    - title: Blog Post Two
+      date: 2023-02-01
+      summary: A brief summary of Blog Post Two.
+      url: /blog/post-two
+  experience:
+    - jobTitle: Software Engineer
+      company: Company Name
+      duration: "2021 - Present"
+      description: A brief description of your role and responsibilities.
+    - jobTitle: Intern
+      company: Another Company
+      duration: "2020 - 2021"
+      description: A brief description of your role and responsibilities.
+  skills:
+    - JavaScript
+    - TypeScript
+    - React
+    - Next.js
+    - Node.js
+    - Tailwind CSS
+  contact:
+    message: "Feel free to reach out for collaborations or inquiries!"

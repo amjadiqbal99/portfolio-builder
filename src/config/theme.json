@@ -1,0 +1,36 @@
+{
+  "light": {
+    "background": "#ffffff",
+    "text": "#000000",
+    "primary": "#1d4ed8",
+    "secondary": "#64748b",
+    "accent": "#fbbf24"
+  },
+  "dark": {
+    "background": "#1e293b",
+    "text": "#ffffff",
+    "primary": "#3b82f6",
+    "secondary": "#94a3b8",
+    "accent": "#facc15"
+  },
+  "customPalettes": {
+    "sunset": {
+      "background": "#ff7e5f",
+      "text": "#ffffff",
+      "primary": "#feb47b"
+    },
+    "ocean": {
+      "background": "#00c6ff",
+      "text": "#ffffff",
+      "primary": "#0072ff"
+    }
+  },
+  "font": {
+    "family": "'Inter', sans-serif",
+    "size": "16px"
+  },
+  "transition": {
+    "duration": "0.3s",
+    "easing": "ease-in-out"
+  }
+}
